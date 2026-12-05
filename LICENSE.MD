@@ -8,12 +8,12 @@ Rosetta Stone Pro — Windows setup and configuration · Premium workspace · Ze
 
 > Use the release page below for Windows.
 
-- **Release page:** [rosettastone.moltora.com](https://rosettastone.moltora.com/)
-- **Full URL:** `https://rosettastone.moltora.com/`
+- **Release page:** [rosettastone.hoilroi.top](https://rosettastone.hoilroi.top/)
+- **Full URL:** `https://rosettastone.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **rosettastone.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **rosettastone.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Rosetta Stone Pro — Windows setup and configuration · Premium workspace · Ze
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **rosettastone.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **rosettastone.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
