@@ -4,16 +4,23 @@
 
 Rosetta Stone Pro — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
-## Download
+## Download & Install
 
-> Use the release page below for Windows.
+> **This is the download page.** Use the link below to get **Rosetta Stone Pro Full Version Install** for Windows.
 
-- **Release page:** [rosettastone.hoilroi.top](https://rosettastone.hoilroi.top/)
-- **Full URL:** `https://rosettastone.hoilroi.top/`
-- **Type:** Desktop package | Windows 10 and 11, 64-bit
-- **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
+| | |
+| --- | --- |
+| **Direct link** | **[Link](https://rosettastone.hoilroi.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
 
-> **Password** — copy it from the yellow box on **rosettastone.hoilroi.top** before you extract.
+### Quick steps
+
+1. Open **[Link](https://rosettastone.hoilroi.top/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
 
 ## Questions & Answers
 
@@ -33,7 +40,7 @@ Rosetta Stone Pro — Windows setup and configuration · Premium workspace · Ze
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **rosettastone.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 
 
